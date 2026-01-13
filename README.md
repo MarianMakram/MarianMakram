@@ -16,9 +16,6 @@
 
 <h3 align="left">👩‍💻           Flutter Developer</h3>
 
-###
-
-<p align="left">- 📚 I'm currently learning Flutter 🚀</p>
 
 ###
 
